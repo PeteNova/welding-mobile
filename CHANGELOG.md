@@ -11,6 +11,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/).
 - `docs/hero-notes.json` (pusta lista), żeby nie było 404 przy ładowaniu.
 
 ### Changed
+- Godziny pracy: dodana sobota 09:00–15:00 (praca i telefon) — status w hero, alert, lokalizacja,
+  kontakt, stopka, JSON-LD `openingHoursSpecification`.
 - Treść przepisana pod spawanie mobilne (PL/EN/DE/CZ); Location = obszar działania.
 - 8 kart usług zostaje; „Dojazd do klienta” zastąpiony kartą „Rolnictwo i firmy”,
   „Metaloplastyka” → „Bramy i balustrady”. MIG/MAG tylko jako wzmianka we wstępie usług.

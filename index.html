@@ -59,6 +59,12 @@
       "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
       "opens": "09:00",
       "closes": "17:30"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Saturday"],
+      "opens": "09:00",
+      "closes": "15:00"
     }
   ],
   "knowsLanguage": ["pl", "en", "de", "cs"],
@@ -1824,7 +1830,7 @@
           </div>
           <p class="hero-cta-note">
             <span data-i18n="hero.cta_note">Przy spawaniu nie zawsze odbieram — oddzwaniam albo odpisuję na WhatsApp.</span><br>
-            <span data-i18n="hero.hours_label">Telefon:</span> <span class="phone-hours"><span data-i18n="hero.hours_short">pn–pt 09:00–18:00</span></span>
+            <span data-i18n="hero.hours_label">Telefon:</span> <span class="phone-hours"><span data-i18n="hero.hours_short">pn–pt 09:00–18:00 · sob 09:00–15:00</span></span>
           </p>
         </div>
         </div><!-- /.hero-text-block -->
@@ -2131,7 +2137,7 @@
       <p class="dim" style="margin-top: 12px; max-width: 40ch;" data-i18n="location.note">Dojeżdżam do klienta — warsztatu stacjonarnego nie ma. Strefy i opłata za dojazd: TBA.</p>
       <div class="location-hours">
         <div class="location-hours-row"><span class="day" data-i18n="location.hours.weekdays">pn – pt</span><span class="time">09:00 – 17:30</span></div>
-        <div class="location-hours-row closed"><span class="day" data-i18n="location.hours.saturday">sobota</span><span class="time" data-i18n="location.hours.closed">Nieczynne</span></div>
+        <div class="location-hours-row"><span class="day" data-i18n="location.hours.saturday">sobota</span><span class="time">09:00 – 15:00</span></div>
         <div class="location-hours-row closed"><span class="day" data-i18n="location.hours.sunday">niedziela</span><span class="time" data-i18n="location.hours.closed2">Nieczynne</span></div>
       </div>
       <div class="location-ctas">
@@ -2186,7 +2192,7 @@
             <svg class="ic ic-lg"><use href="#i-clock"/></svg>
             <div>
               <span class="k" data-i18n="contact.hours">Godziny pracy</span>
-              <div class="v"><span data-i18n="contact.hours_weekdays">Poniedziałek – Piątek · 09:00 – 17:30</span><br><span data-i18n="contact.hours_weekend">Sobota i niedziela · Nieczynne</span></div>
+              <div class="v"><span data-i18n="contact.hours_weekdays">Poniedziałek – Piątek · 09:00 – 17:30</span><br><span data-i18n="contact.hours_saturday">Sobota · 09:00 – 15:00</span><br><span data-i18n="contact.hours_sunday">Niedziela · Nieczynne</span></div>
             </div>
           </div>
           <div class="contact-detail">
@@ -2279,7 +2285,7 @@
           <li><span data-i18n="days.wednesday">Środa</span><span>09:00 – 17:30</span></li>
           <li><span data-i18n="days.thursday">Czwartek</span><span>09:00 – 17:30</span></li>
           <li><span data-i18n="days.friday">Piątek</span><span>09:00 – 17:30</span></li>
-          <li><span data-i18n="days.saturday">Sobota</span><span class="closed" data-i18n="hours.closed">Nieczynne</span></li>
+          <li><span data-i18n="days.saturday">Sobota</span><span>09:00 – 15:00</span></li>
           <li><span data-i18n="days.sunday">Niedziela</span><span class="closed" data-i18n="hours.closed2">Nieczynne</span></li>
         </ul>
       </div>
@@ -2321,7 +2327,7 @@
   const TRANSLATIONS = {
     pl: {
       nav: { services: "Usługi", process: "Proces", pricing: "Cennik", reviews: "Opinie", location: "Lokalizacja", contact: "Kontakt", cta: "Wycena" },
-      alert: { open: "Przyjmuję zlecenia — zadzwoń <a href=\"tel:+48000000000\">TBA</a> i umów spawanie na miejscu", closed: "<span class=\"offline-tag\">POZA GODZINAMI</span> <a href=\"#contact\" class=\"enquiry-link\">Wyślij zapytanie</a> lub zadzwoń <a href=\"tel:+48000000000\">TBA</a> pn–pt 09:00–18:00." },
+      alert: { open: "Przyjmuję zlecenia — zadzwoń <a href=\"tel:+48000000000\">TBA</a> i umów spawanie na miejscu", closed: "<span class=\"offline-tag\">POZA GODZINAMI</span> <a href=\"#contact\" class=\"enquiry-link\">Wyślij zapytanie</a> lub zadzwoń <a href=\"tel:+48000000000\">TBA</a> pn–pt 09:00–18:00, sob 09:00–15:00." },
       hero: {
         readout: "Mobilnie · Lewin Kłodzki",
         title: { line1_pre: "Mobilny ", line1_em: "spawacz", line1_post: ".", line2: "TIG · Aluminium · INOX · Stal." },
@@ -2330,7 +2336,7 @@
         cta_quote: "Poproś o wycenę",
         cta_note: "Przy spawaniu nie zawsze odbieram — oddzwaniam albo odpisuję na WhatsApp.",
         hours_label: "Telefon:",
-        hours_short: "pn–pt 09:00–18:00",
+        hours_short: "pn–pt 09:00–18:00 · sob 09:00–15:00",
         meta: { rate_label: "// STAWKA", rate_val: "TBA zł / godz.", min_label: "// DOJAZD", min_val: "wg strefy · TBA", materials_label: "// MATERIAŁY", materials_val: "Al · INOX · ST", turnaround_label: "// TERMIN", turnaround_val: "Do uzgodnienia" }
       },
       trust: { 1: { title: "Specjalista TIG", sub: "Aluminium, INOX, stal" }, 2: { title: "Uczciwe wyceny", sub: "Bez niespodzianek" }, 3: { title: "Dojazd do klienta", sub: "Spawanie na miejscu" }, 4: { title: "Czysty finisz", sub: "Gotowe pod lakier" } },
@@ -2375,7 +2381,7 @@
       location: {
         area_line1: "Lewin Kłodzki i okolice", area_line2: "powiat kłodzki · pogranicze CZ",
         note: "Dojeżdżam do klienta — warsztatu stacjonarnego nie ma. Strefy i opłata za dojazd: TBA.",
-        hours: { weekdays: "pn – pt", saturday: "sobota", sunday: "niedziela", closed: "Nieczynne", closed2: "Nieczynne" },
+        hours: { weekdays: "pn – pt", saturday: "sobota", sunday: "niedziela", closed2: "Nieczynne" },
         directions: "Obszar na mapie", call: "Zadzwoń"
       },
       contact: {
@@ -2383,7 +2389,7 @@
         address: "Obszar działania", address_val: "Lewin Kłodzki i okolice", address_val2: "powiat kłodzki · pogranicze CZ",
         phone: "Telefon", phone_workshop: "// Komórka — Piotr",
         email: "E-mail", hours: "Godziny pracy",
-        hours_weekdays: "Poniedziałek – Piątek · 09:00 – 17:30", hours_weekend: "Sobota i niedziela · Nieczynne"
+        hours_weekdays: "Poniedziałek – Piątek · 09:00 – 17:30", hours_saturday: "Sobota · 09:00 – 15:00", hours_sunday: "Niedziela · Nieczynne"
       },
       form: {
         title: "Poproś o wycenę", subtitle: "Opisz zlecenie.",
@@ -2422,15 +2428,15 @@
         closes_at: "Pracuję do {time} · jeszcze {dur}",
         am: "", pm: "",
         next_tomorrow: "jutro",
-        phone_hours: "pn–pt 09:00–18:00",
-        workshop_hours: "pn–pt 09:00–17:30",
+        phone_hours: "pn–pt 09:00–18:00 · sob 09:00–15:00",
+        workshop_hours: "pn–pt 09:00–17:30 · sob 09:00–15:00",
         phone_offline_tip: "Telefon poza godzinami pracy. Możesz spróbować — odbierze poczta głosowa."
       },
       hours: { closed: "Nieczynne", closed2: "Nieczynne", open: "Pracuję", opens_at: "start {day} o {time}", opens_today: "Start dziś o {time}", closes_in: "koniec za {dur}", h: "g", m: "min" }
     },
     en: {
       nav: { services: "Services", process: "Process", pricing: "Pricing", reviews: "Reviews", location: "Location", contact: "Contact", cta: "Free Quote" },
-      alert: { open: "Now taking jobs — call <a href=\"tel:+48000000000\">TBA</a> to book on-site welding", closed: "<span class=\"offline-tag\">OFFLINE</span> To book a job — <a href=\"#contact\" class=\"enquiry-link\">leave an enquiry below</a> or call <a href=\"tel:+48000000000\">TBA</a> Mon–Fri 09:00–18:00" },
+      alert: { open: "Now taking jobs — call <a href=\"tel:+48000000000\">TBA</a> to book on-site welding", closed: "<span class=\"offline-tag\">OFFLINE</span> To book a job — <a href=\"#contact\" class=\"enquiry-link\">leave an enquiry below</a> or call <a href=\"tel:+48000000000\">TBA</a> Mon–Fri 09:00–18:00, Sat 09:00–15:00" },
       hero: {
         readout: "Mobile · Lewin Kłodzki",
         title: { line1_pre: "Mobile ", line1_em: "welder", line1_post: ".", line2: "TIG · Aluminium · Stainless · Steel." },
@@ -2439,7 +2445,7 @@
         cta_quote: "Request a quote",
         cta_note: "Mid-weld I can't always pick up — I'll call back or reply on WhatsApp.",
         hours_label: "Phone:",
-        hours_short: "Mon–Fri 09:00–18:00",
+        hours_short: "Mon–Fri 09:00–18:00 · Sat 09:00–15:00",
         meta: { rate_label: "// RATE", rate_val: "PLN TBA / hr", min_label: "// CALL-OUT", min_val: "by zone · TBA", materials_label: "// MATERIALS", materials_val: "Al · SS · MS", turnaround_label: "// SCHEDULE", turnaround_val: "By arrangement" }
       },
       trust: { 1: { title: "TIG Specialist", sub: "Aluminium, SS, MS" }, 2: { title: "Honest Quotes", sub: "No surprises" }, 3: { title: "Mobile Service", sub: "Welding on site" }, 4: { title: "Clean Finish", sub: "Ready for paint" } },
@@ -2484,7 +2490,7 @@
       location: {
         area_line1: "Lewin Kłodzki & surroundings", area_line2: "Kłodzko County · Czech border area",
         note: "I come to you — there's no fixed workshop. Call-out zones and fees: TBA.",
-        hours: { weekdays: "Mon – Fri", saturday: "Saturday", sunday: "Sunday", closed: "Closed", closed2: "Closed" },
+        hours: { weekdays: "Mon – Fri", saturday: "Saturday", sunday: "Sunday", closed2: "Closed" },
         directions: "Area on the map", call: "Call"
       },
       contact: {
@@ -2492,7 +2498,7 @@
         address: "Service area", address_val: "Lewin Kłodzki & surroundings", address_val2: "Kłodzko County · Czech border area",
         phone: "Phone", phone_workshop: "// Mobile — Piotr",
         email: "Email", hours: "Working hours",
-        hours_weekdays: "Monday – Friday · 09:00 – 17:30", hours_weekend: "Saturday & Sunday · Closed"
+        hours_weekdays: "Monday – Friday · 09:00 – 17:30", hours_saturday: "Saturday · 09:00 – 15:00", hours_sunday: "Sunday · Closed"
       },
       form: {
         title: "Request a quote", subtitle: "Tell me about the job.",
@@ -2531,15 +2537,15 @@
         closes_at: "Working until {time} · {dur} left",
         am: "AM", pm: "PM",
         next_tomorrow: "tomorrow",
-        phone_hours: "Mon–Fri 09:00–18:00",
-        workshop_hours: "Mon–Fri 09:00–17:30",
+        phone_hours: "Mon–Fri 09:00–18:00 · Sat 09:00–15:00",
+        workshop_hours: "Mon–Fri 09:00–17:30 · Sat 09:00–15:00",
         phone_offline_tip: "Phone out of hours. You can still try — voicemail picks up."
       },
       hours: { closed: "Closed", closed2: "Closed", open: "Working", opens_at: "back {day} at {time}", opens_today: "Back today at {time}", closes_in: "done in {dur}", h: "h", m: "m" }
     },
     de: {
       nav: { services: "Leistungen", process: "Ablauf", pricing: "Preise", reviews: "Bewertungen", location: "Standort", contact: "Kontakt", cta: "Angebot" },
-      alert: { open: "Aufträge werden angenommen — rufen Sie <a href=\"tel:+48000000000\">TBA</a> an und buchen Sie Schweißen vor Ort", closed: "<span class=\"offline-tag\">GESCHLOSSEN</span> Auftrag aufgeben — <a href=\"#contact\" class=\"enquiry-link\">Anfrage unten senden</a> oder <a href=\"tel:+48000000000\">TBA</a> anrufen, Mo–Fr 09:00–18:00" },
+      alert: { open: "Aufträge werden angenommen — rufen Sie <a href=\"tel:+48000000000\">TBA</a> an und buchen Sie Schweißen vor Ort", closed: "<span class=\"offline-tag\">GESCHLOSSEN</span> Auftrag aufgeben — <a href=\"#contact\" class=\"enquiry-link\">Anfrage unten senden</a> oder <a href=\"tel:+48000000000\">TBA</a> anrufen, Mo–Fr 09:00–18:00, Sa 09:00–15:00" },
       hero: {
         readout: "Mobil · Lewin Kłodzki",
         title: { line1_pre: "Mobiler ", line1_em: "Schweißer", line1_post: ".", line2: "WIG · Aluminium · Edelstahl · Stahl." },
@@ -2548,7 +2554,7 @@
         cta_quote: "Angebot anfordern",
         cta_note: "Beim Schweißen kann ich nicht immer abnehmen — ich rufe zurück oder antworte per WhatsApp.",
         hours_label: "Telefon:",
-        hours_short: "Mo–Fr 09:00–18:00",
+        hours_short: "Mo–Fr 09:00–18:00 · Sa 09:00–15:00",
         meta: { rate_label: "// STUNDENSATZ", rate_val: "TBA PLN / Std.", min_label: "// ANFAHRT", min_val: "nach Zone · TBA", materials_label: "// MATERIALIEN", materials_val: "Al · VA · ST", turnaround_label: "// TERMIN", turnaround_val: "Nach Absprache" }
       },
       trust: { 1: { title: "WIG-Spezialist", sub: "Aluminium, Edelstahl, Stahl" }, 2: { title: "Faire Angebote", sub: "Keine Überraschungen" }, 3: { title: "Mobiler Service", sub: "Schweißen vor Ort" }, 4: { title: "Saubere Optik", sub: "Lackierfertig" } },
@@ -2593,7 +2599,7 @@
       location: {
         area_line1: "Lewin Kłodzki & Umgebung", area_line2: "Landkreis Kłodzko · Grenzgebiet CZ",
         note: "Ich komme zu Ihnen — eine feste Werkstatt gibt es nicht. Anfahrtszonen und Pauschalen: TBA.",
-        hours: { weekdays: "Mo – Fr", saturday: "Samstag", sunday: "Sonntag", closed: "Geschlossen", closed2: "Geschlossen" },
+        hours: { weekdays: "Mo – Fr", saturday: "Samstag", sunday: "Sonntag", closed2: "Geschlossen" },
         directions: "Gebiet auf der Karte", call: "Anrufen"
       },
       contact: {
@@ -2601,7 +2607,7 @@
         address: "Einsatzgebiet", address_val: "Lewin Kłodzki & Umgebung", address_val2: "Landkreis Kłodzko · Grenzgebiet CZ",
         phone: "Telefon", phone_workshop: "// Mobil — Piotr",
         email: "E-Mail", hours: "Arbeitszeiten",
-        hours_weekdays: "Montag – Freitag · 09:00 – 17:30", hours_weekend: "Samstag & Sonntag · Geschlossen"
+        hours_weekdays: "Montag – Freitag · 09:00 – 17:30", hours_saturday: "Samstag · 09:00 – 15:00", hours_sunday: "Sonntag · Geschlossen"
       },
       form: {
         title: "Angebot anfordern", subtitle: "Beschreiben Sie den Auftrag.",
@@ -2640,15 +2646,15 @@
         closes_at: "Im Einsatz bis {time} · noch {dur}",
         am: "", pm: "",
         next_tomorrow: "morgen",
-        phone_hours: "Mo–Fr 09:00–18:00",
-        workshop_hours: "Mo–Fr 09:00–17:30",
+        phone_hours: "Mo–Fr 09:00–18:00 · Sa 09:00–15:00",
+        workshop_hours: "Mo–Fr 09:00–17:30 · Sa 09:00–15:00",
         phone_offline_tip: "Telefon außerhalb der Zeiten. Versuchen Sie es trotzdem — die Mailbox nimmt ab."
       },
       hours: { closed: "Geschlossen", closed2: "Geschlossen", open: "Im Einsatz", opens_at: "wieder {day} um {time}", opens_today: "Heute ab {time}", closes_in: "Ende in {dur}", h: "Std.", m: "Min." }
     },
     cz: {
       nav: { services: "Služby", process: "Postup", pricing: "Ceník", reviews: "Recenze", location: "Lokalita", contact: "Kontakt", cta: "Nabídka" },
-      alert: { open: "Přijímám zakázky — zavolejte <a href=\"tel:+48000000000\">TBA</a> a domluvte svařování na místě", closed: "<span class=\"offline-tag\">MIMO PROVOZ</span> <a href=\"#contact\" class=\"enquiry-link\">Pošlete poptávku</a> nebo zavolejte <a href=\"tel:+48000000000\">TBA</a> po–pá 09:00–18:00." },
+      alert: { open: "Přijímám zakázky — zavolejte <a href=\"tel:+48000000000\">TBA</a> a domluvte svařování na místě", closed: "<span class=\"offline-tag\">MIMO PROVOZ</span> <a href=\"#contact\" class=\"enquiry-link\">Pošlete poptávku</a> nebo zavolejte <a href=\"tel:+48000000000\">TBA</a> po–pá 09:00–18:00, so 09:00–15:00." },
       hero: {
         readout: "Mobilně · Lewin Kłodzki",
         title: { line1_pre: "Mobilní ", line1_em: "svářeč", line1_post: ".", line2: "TIG · Hliník · Nerez · Ocel." },
@@ -2657,7 +2663,7 @@
         cta_quote: "Poptat cenu",
         cta_note: "Při svařování nemusím vždy zvednout — zavolám zpět nebo odpovím přes WhatsApp.",
         hours_label: "Telefon:",
-        hours_short: "po–pá 09:00–18:00",
+        hours_short: "po–pá 09:00–18:00 · so 09:00–15:00",
         meta: { rate_label: "// SAZBA", rate_val: "TBA PLN / hod.", min_label: "// DOJEZD", min_val: "dle zóny · TBA", materials_label: "// MATERIÁLY", materials_val: "Al · NEREZ · OCEL", turnaround_label: "// TERMÍN", turnaround_val: "Dle dohody" }
       },
       trust: { 1: { title: "Specialista TIG", sub: "Hliník, nerez, ocel" }, 2: { title: "Férové ceny", sub: "Bez překvapení" }, 3: { title: "Dojezd ke klientovi", sub: "Svařování na místě" }, 4: { title: "Čistý povrch", sub: "Připraveno k lakování" } },
@@ -2702,7 +2708,7 @@
       location: {
         area_line1: "Lewin Kłodzki a okolí", area_line2: "okres Kladsko · česko-polské pohraničí",
         note: "Přijedu za vámi — stálou dílnu nemám. Zóny a poplatek za dojezd: TBA.",
-        hours: { weekdays: "po – pá", saturday: "sobota", sunday: "neděle", closed: "Zavřeno", closed2: "Zavřeno" },
+        hours: { weekdays: "po – pá", saturday: "sobota", sunday: "neděle", closed2: "Zavřeno" },
         directions: "Oblast na mapě", call: "Zavolat"
       },
       contact: {
@@ -2710,7 +2716,7 @@
         address: "Oblast působnosti", address_val: "Lewin Kłodzki a okolí", address_val2: "okres Kladsko · česko-polské pohraničí",
         phone: "Telefon", phone_workshop: "// Mobil — Piotr",
         email: "E-mail", hours: "Pracovní doba",
-        hours_weekdays: "Pondělí – Pátek · 09:00 – 17:30", hours_weekend: "Sobota a neděle · Zavřeno"
+        hours_weekdays: "Pondělí – Pátek · 09:00 – 17:30", hours_saturday: "Sobota · 09:00 – 15:00", hours_sunday: "Neděle · Zavřeno"
       },
       form: {
         title: "Poptat cenu", subtitle: "Popište zakázku.",
@@ -2749,8 +2755,8 @@
         closes_at: "Pracuji do {time} · ještě {dur}",
         am: "", pm: "",
         next_tomorrow: "zítra",
-        phone_hours: "po–pá 09:00–18:00",
-        workshop_hours: "po–pá 09:00–17:30",
+        phone_hours: "po–pá 09:00–18:00 · so 09:00–15:00",
+        workshop_hours: "po–pá 09:00–17:30 · so 09:00–15:00",
         phone_offline_tip: "Telefon mimo pracovní dobu. Můžete to zkusit — přepne se hlasová schránka."
       },
       hours: { closed: "Zavřeno", closed2: "Zavřeno", open: "Pracuji", opens_at: "opět {day} v {time}", opens_today: "Dnes od {time}", closes_in: "konec za {dur}", h: "h", m: "min" }
@@ -2873,6 +2879,7 @@
       const OPEN_H = 9;
       const WORKSHOP_CLOSE_H = 17, WORKSHOP_CLOSE_M = 30; // cars on lift until 17:30
       const PHONE_CLOSE_H = 18, PHONE_CLOSE_M = 0; // Piotr picks up the phone until 18:00
+      const SAT_CLOSE_H = 15, SAT_CLOSE_M = 0; // Saturday: work and phone 09:00–15:00
       // Legacy aliases used by existing status badge logic (workshop window)
       const CLOSE_H = WORKSHOP_CLOSE_H, CLOSE_M = WORKSHOP_CLOSE_M;
       const DAYS = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
@@ -2959,11 +2966,11 @@
       }
       const DAY_KEYS = ['days.sunday','days.monday','days.tuesday','days.wednesday','days.thursday','days.friday','days.saturday'];
       function nextOpenDay(dayOfWeek) {
-        // Mon=1..Fri=5 are open
+        // Mon=1..Sat=6 are open
         let d = dayOfWeek;
         for (let i = 1; i <= 7; i++) {
           d = (d + 1) % 7;
-          if (d >= 1 && d <= 5) return t(DAY_KEYS[d]);
+          if (d >= 1 && d <= 6) return t(DAY_KEYS[d]);
         }
         return t('days.monday');
       }
@@ -3015,9 +3022,11 @@
           }
         }
 
-        // Default path — regular Mon–Fri schedule
-        const isWeekday = dow >= 1 && dow <= 5;
-        const closeMins = CLOSE_H * 60 + CLOSE_M;
+        // Default path — Mon–Fri 09:00–17:30, Sat 09:00–15:00
+        const isWeekday = dow >= 1 && dow <= 6;
+        const dayCloseH = dow === 6 ? SAT_CLOSE_H : CLOSE_H;
+        const dayCloseM = dow === 6 ? SAT_CLOSE_M : CLOSE_M;
+        const closeMins = dayCloseH * 60 + dayCloseM;
         const openMins = OPEN_H * 60;
 
         if (!isWeekday) {
@@ -3038,7 +3047,7 @@
           };
         }
         if (nowMins >= closeMins) {
-          const next = dow === 5 ? t('days.monday') : t(DAY_KEYS[dow + 1]);
+          const next = dow === 6 ? t('days.monday') : t(DAY_KEYS[dow + 1]);
           return {
             open: false,
             text: t('status.closed'),
@@ -3046,12 +3055,12 @@
             line2: t('status.opens_at_next', { day: next, time: fmt12(OPEN_H, 0) })
           };
         }
-        const minsLeft = minsUntil(CLOSE_H, CLOSE_M, h, m);
+        const minsLeft = minsUntil(dayCloseH, dayCloseM, h, m);
         return {
           open: true,
           text: t('status.open'),
           line1Tail: t('status.open'),
-          line2: t('status.closes_at', { time: fmt12(CLOSE_H, CLOSE_M), dur: fmtDuration(minsLeft) })
+          line2: t('status.closes_at', { time: fmt12(dayCloseH, dayCloseM), dur: fmtDuration(minsLeft) })
         };
       }
 
@@ -3117,11 +3126,11 @@
           }
         }
 
-        // Default path — regular Mon–Fri 09:00–18:00
+        // Default path — Mon–Fri 09:00–18:00, Sat 09:00–15:00
         const dow = now.getDay();
-        const isWeekday = dow >= 1 && dow <= 5;
-        if (!isWeekday) return false;
-        return nowMins >= (OPEN_H * 60) && nowMins < (PHONE_CLOSE_H * 60 + PHONE_CLOSE_M);
+        if (dow === 0) return false;
+        const phoneClose = dow === 6 ? SAT_CLOSE_H * 60 + SAT_CLOSE_M : PHONE_CLOSE_H * 60 + PHONE_CLOSE_M;
+        return nowMins >= (OPEN_H * 60) && nowMins < phoneClose;
       }
 
       function render() {
